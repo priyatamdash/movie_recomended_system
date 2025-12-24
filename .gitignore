@@ -1,0 +1,17 @@
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# Python / ML
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+
+# Models & Data
+*.pkl
+*.h5
+*.joblib
+*.csv
+*.zip
